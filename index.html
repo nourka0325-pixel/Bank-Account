@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>bank account</title>
+     <link rel="stylesheet" href="style.css">
+     <script src="BankAccount.js" defer></script>
+ </head>
+ <body>
+   <div class="web-warpper">
+     <header class="bank-header">
+       <div class="header-container">
+         <div class="bank-brand">Mini Bank</div>
+         <nav class="nav">
+           <a href="#">الرئيسية</a>
+           <a href="#">الحسابات</a>
+           <a href="#">التقارير</a>
+           <a href="#">التحويلات</a>
+         </nav>
+         <div class="user-profile">
+           <div class="user-detailes">
+             <span class="user-name"> Ahmed</span>
+             <span class="account-type">checking account</span>
+           </div>
+         </div>
+        </div>
+     </header>
+     <main class="main-content">
+       <div class="grid-container">
+         <section class="web-card balance-stage">
+           <h2 class="section-title en-text">the Balance Stage</h2>
+           <div class="card-body">
+             <p class="sub-title">الرصيد الحالي</p>
+             <div class="balance-amount">4,500.00 <span class="currency">DZ</span></div>  
+           </div>
+         </section>
+         <section class=" web-card action-zone">
+          <h2 class="section-title en-text">Action Zone</h2>
+          <div class="card-body">
+            <div class="input-group">
+              <label for="amount-input" class="sub-title">المبلغ المراد معالجته</label>
+              <input type="text" id="amount-input" placeholder="ادخل المبلغ هنا">
+            </div>
+            <div class="buttons-group">
+              <button class="btn btn-deposite">
+                <span class="btn-text">ايداع</span>
+              </button>
+              <button class="btn btn-withdraw">
+                <span class="btn-text">سحب</span>
+              </button>
+            </div>
+          </div>
+         </section>
+         <section class="web-card feedback-center">
+          <h2 class="section-title en-text">feedback Center</h2>
+          <div class="card-body">
+            <div class="alaret message">
+              <span class="alaret-text"> تمت عملية الايداع بنجاح !</span>
+            </div>
+
+          </div>
+         </section>
+       </div>
+     </main>
+   </div> 
+
+ </body>
+</html>
